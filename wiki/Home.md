@@ -4,7 +4,7 @@ Power management — sysfs battery/AC monitoring, CPU power profiles (power-save
 
 ## Overview
 
-`SigmaOS-power` is a SigmaOS component repository (tier 1, scaffold maturity).
+`SigmaOS-power` is a SigmaOS component repository (tier 1, Beta maturity).
 It follows the fleet-wide engineering principles: single responsibility,
 fail-fast errors, secure defaults, AAA-tested code, and SigmaOS identity
 only.
