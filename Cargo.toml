@@ -4,7 +4,7 @@ version="0.1.0"
 edition="2021"
 license="GPL-3.0-or-later"
 repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-power"
-description = "Power management component for SigmaOS — battery monitoring, sleep/suspend, and power profiles"
+description = "Power management — sysfs battery/AC monitoring, CPU power profiles (power-saver/balanced/performance), logind sleep actions"
 [[bin]]
 name="sigmaos-power"
 path="src/main.rs"

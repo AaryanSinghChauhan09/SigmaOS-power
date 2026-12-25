@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Power management — sysfs battery/AC monitoring, CPU power profiles, logind sleep actions
+- **Description:** Power management — sysfs battery/AC monitoring, CPU power profiles (power-saver/balanced/performance), logind sleep actions
 - **Working State:** **Implemented — core engine + CLI complete**
 - **Declared Maturity:** `Beta`
 - **Test Evidence:** 11 unit tests (sysfs collectors, status aggregation, profile planning/application, sleep planning, active-profile detection); fmt/clippy clean; CLI verified live against host sysfs (BAT1/ACAD detected, governor writes planned deterministically)

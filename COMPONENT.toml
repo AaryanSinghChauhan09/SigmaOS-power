@@ -4,7 +4,7 @@ tier = 1
 stability = "beta"
 language = "rust"
 license = "GPL-3.0-or-later"
-description = "Power management component for SigmaOS — battery monitoring, sleep/suspend, and power profiles"
+description = "Power management — sysfs battery/AC monitoring, CPU power profiles (power-saver/balanced/performance), logind sleep actions"
 upstream = []
 
 [contract]

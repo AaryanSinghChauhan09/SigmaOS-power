@@ -1,6 +1,6 @@
 # SigmaOS-power
 
-Power management component for SigmaOS — battery monitoring, sleep/suspend, and power profiles
+Power management — sysfs battery/AC monitoring, CPU power profiles (power-saver/balanced/performance), logind sleep actions
 
 ## Overview
 
