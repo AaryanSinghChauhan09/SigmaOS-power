@@ -1,4 +1,17 @@
 [component]
-name="SigmaOS-power"
-tier=1
-language="rust"
+name = "SigmaOS-power"
+tier = 1
+stability = "scaffold"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "Power management component for SigmaOS — battery monitoring, sleep/suspend, and power profiles"
+upstream = []
+
+[contract]
+provides = ["sigmaos-power"]
+depends_on = []
+
+[maturity]
+status = "Scaffold"
+test_evidence = "Inline unit tests in src/main.rs"
+next_milestone = "Real implementation"
