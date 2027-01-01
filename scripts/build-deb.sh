@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Power management — sysfs battery/AC monitoring, CPU power profiles (power-saver/balanced/performance), logind 
- Power management — sysfs battery/AC monitoring, CPU power profiles (power-saver/balanced/performance), logind 
+ SigmaOS component: Power management — sysfs battery/AC monitoring, CPU power profiles (power-saver/balanced/performance), logind 
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
