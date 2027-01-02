@@ -1,6 +1,7 @@
 ## SigmaOS-power
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-power — Development Plan
 - [power_Wiki](power_Wiki.md) — SigmaOS-power Component Wiki
 
 ## Fleet
