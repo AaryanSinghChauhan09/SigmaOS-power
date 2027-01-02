@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 use sigmaos_power::{status_report, PowerManager, SleepTarget, SysRunner};
 use std::path::PathBuf;
 use std::process::ExitCode;
