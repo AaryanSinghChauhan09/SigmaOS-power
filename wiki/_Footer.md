@@ -1,0 +1,1 @@
+**SigmaOS-power** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-power) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-power/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
